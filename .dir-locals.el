@@ -1,2 +1,2 @@
 ((c++-mode . ((indent-tabs-mode . t)))
- (c-mode . ((mode . c++))))
+ (c-mode . ((mode . c++))))ddd
